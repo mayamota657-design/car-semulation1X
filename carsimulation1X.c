@@ -5,4 +5,5 @@ int main(){
      scanf("%b%a",&b,&a);
      sum=b+a;
      printf("totqal sum is%d",sum);
+     printf("hi");
 }
